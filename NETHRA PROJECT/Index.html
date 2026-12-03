@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>NETRA Robot Monitoring System</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header class="topbar">
+
+        <!-- BRAND LOGO -->
+        <div class="brand">
+
+            <div class="brand-logo">N</div>
+
+            <div>
+                <h1>NETRA</h1>
+                <p>ROBOT MISSION CONTROL</p>
+            </div>
+
+        </div>
+
+        <!-- NAVIGATION MENU -->
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#fleet">Fleet</a>
+            <a href="#telemetry">Telemetry</a>
+            <a href="#alerts">Alerts</a>
+        </nav>
+
+        <!-- SYSTEM STATUS AND CLOCK -->
+        <div class="header-right">
+
+            <span class="online-dot"></span>
+
+            <span>SYSTEM ONLINE</span>
+
+            <strong id="clock">--:--:--</strong>
+
+        </div>
+
+        <!-- DISPATCH BUTTON -->
+        <button id="dispatch-open" type="button">
+            + Dispatch Mission
+        </button>
+
+    </header>
+
+
+    <!-- MAIN DASHBOARD -->
+    <main id="dashboard" class="dashboard">
+
+        <h2>Robot Mission Dashboard</h2>
+
+        <p>Welcome to NETRA Robot Monitoring System.</p>
+
+        <div class="dashboard-cards">
+
+            <div class="card" id="fleet">
+                <h3>Total Robots</h3>
+                <p>05</p>
+                <span>Registered Robots</span>
+            </div>
+
+            <div class="card" id="telemetry">
+                <h3>Active Missions</h3>
+                <p>03</p>
+                <span>Missions in Progress</span>
+            </div>
+
+            <div class="card" id="alerts">
+                <h3>System Alerts</h3>
+                <p>02</p>
+                <span>Pending Notifications</span>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- CONNECT JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
